@@ -20,6 +20,7 @@
 
 * [Notion AI](https://www.notion.so/product/ai) - 直接在你的笔记和文档中使用的写作伙伴，可以总结、润色、创意思考。
 * [Copy.ai](https://www.copy.ai/) - 专注于市场营销文案生成，如广告语、博客标题和社交媒体内容。
+* [Sofia](https://www.sofia-post.com/en) - 商家可在 WhatsApp 中发送照片，编辑针对不同社交平台生成的文案。
 * [Grammarly](https://www.grammarly.com/) - 不仅仅是语法检查，现在也加入了AI功能来改进写作风格和清晰度。
 
 ### AI 图像生成与编辑
