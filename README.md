@@ -35,6 +35,10 @@
 * [Cursor](https://cursor.sh/) - 一个为AI协作而生的代码编辑器，深度集成了代码生成和编辑能力。
 * [Codeium](https://codeium.com/) - Copilot 的一个强力免费替代品，支持多种语言和IDE。
 
+### AI 视频与音频
+
+* [LobbyClip](https://www.lobbyclip.com/) - 将朋友、情侣或宠物的两张照片制作成 Hotel Lobby 风格 AI 双人短片，支持 MP4 下载。
+
 ---
 
 ## 贡献指南
